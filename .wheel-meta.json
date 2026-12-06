@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1123,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-101",
+  "project": "retaining-walls-ipswich-red-flags-8a6bd82ba3f0fd9ad365cdf309e3d",
+  "parent_t1_ref": "ipswichretainingwalls-150",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining walls ipswich red flags",
+  "intended_url": "https://sites-e470-2.web.app/retaining-walls-ipswich-red-flags-8a6bd82ba3f0fd9ad365cdf309e3d/",
+  "tier": "T2",
+  "writeback_nonce": "e2097691db2c65b2",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/retaining-walls-ipswich-617f5f47044071369c6fa38bb128c3f6ec758b2/",
+      "anchor": "retaining walls ipswich explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
